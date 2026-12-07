@@ -17,3 +17,9 @@
 macOS의 Dock과 Spotlight 검색을 Windows에서 쓸 수 있게 만든 네이티브 런처입니다. Rust와 DirectComposition으로 앱 검색, Dock 확대 효과, 상단 상태 표시줄을 구현했습니다.
 
 `Rust` `Win32` `DirectComposition` · [릴리스](https://github.com/yubin0210/mac-windows-launcher/releases)
+
+## 최근 GitHub 활동
+
+![최근 30일 공개 GitHub 활동: 커밋, 생성한 PR·이슈, PR 리뷰, 일별 추이](./assets/github-activity.svg)
+
+<sub>최근 30일 공개 기여 기준 · [gcchart](https://github.com/pipipi-dev/gcchart)</sub>
